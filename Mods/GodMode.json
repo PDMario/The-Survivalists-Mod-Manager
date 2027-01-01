@@ -1,0 +1,15 @@
+{
+    "id": "god_mode",
+    "name": "God Mode",
+    "version": "0.1.0",
+    "description": "Blocks negative health changes through LogicalImmuneSystem.",
+    "target": "GameAssembly.dll",
+    "sha256": "37490f7dac49fd6bc7b48368c0f2140d8978ffd296b4199e65748c2f7f9a8a12",
+    "patches": [
+        {
+            "offset": 13363232,
+            "original": "55 8B EC 8B 45 08 56 6A 00 FF 75 14",
+            "replacement": "31 C0 83 7C 24 0C 00 0F 9D C0 C3 90"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "infinite_stamina",
+    "name": "Infinite Stamina",
+    "version": "0.1.0",
+    "description": "Prevents stamina consumption through TryConsume.",
+    "target": "GameAssembly.dll",
+    "sha256": "37490f7dac49fd6bc7b48368c0f2140d8978ffd296b4199e65748c2f7f9a8a12",
+    "patches": [
+        {
+            "offset": 10919392,
+            "original": "55 8B EC 83 EC 20",
+            "replacement": "B8 01 00 00 00 C3"
+        }
+    ]
+}

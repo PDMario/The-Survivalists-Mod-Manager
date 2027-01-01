@@ -1,0 +1,20 @@
+{
+  "id": "fast_crafting",
+  "name": "Fast Crafting",
+  "version": "0.1.0",
+  "description": "Sets base item crafting duration to 0.5 seconds.",
+  "target": "GameAssembly.dll",
+  "sha256": "37490f7dac49fd6bc7b48368c0f2140d8978ffd296b4199e65748c2f7f9a8a12",
+  "patches": [
+    {
+      "offset": 10458235,
+      "original": "D9 40 34 5D C3",
+      "replacement": "E9 05 00 00 00"
+    },
+    {
+      "offset": 10458245,
+      "original": "CC CC CC CC CC CC CC CC CC CC CC",
+      "replacement": "D9 E8 D9 E8 D8 C0 DE F9 5D C3 90"
+    }
+  ]
+}

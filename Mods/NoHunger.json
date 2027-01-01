@@ -1,0 +1,25 @@
+{
+    "id": "no_hunger",
+    "name": "No Hunger",
+    "version": "0.1.0",
+    "description": "Prevents periodic hunger depletion and starvation damage.",
+    "target": "GameAssembly.dll",
+    "sha256": "37490f7dac49fd6bc7b48368c0f2140d8978ffd296b4199e65748c2f7f9a8a12",
+    "patches": [
+        {
+            "offset": 13361368,
+            "original": "2B 48 18",
+            "replacement": "90 90 90"
+        },
+        {
+            "offset": 13362099,
+            "original": "2B 48 28",
+            "replacement": "90 90 90"
+        },
+        {
+            "offset": 13362131,
+            "original": "8B 40 2C",
+            "replacement": "33 C0 90"
+        }
+    ]
+}

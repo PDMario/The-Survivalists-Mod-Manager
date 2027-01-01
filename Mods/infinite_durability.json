@@ -1,0 +1,15 @@
+{
+    "id": "infinite_durability",
+    "name": "Infinite Durability",
+    "version": "0.1.0",
+    "description": "Prevents durability loss through ItemDurabilityHandler.",
+    "target": "GameAssembly.dll",
+    "sha256": "37490f7dac49fd6bc7b48368c0f2140d8978ffd296b4199e65748c2f7f9a8a12",
+    "patches": [
+        {
+            "offset": 10450798,
+            "original": "7E 1B",
+            "replacement": "EB 1B"
+        }
+    ]
+}
